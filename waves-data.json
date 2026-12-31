@@ -1,38 +1,11 @@
 {
-  "fetched": "2026-12-30T10:40:40.735Z",
+  "fetched": "2026-12-31T10:47:48.699Z",
   "spot": "תל אביב · חוף הילטון",
   "lat": 32.0892,
   "lon": 34.7695,
-  "seaTemp": 19.6,
+  "seaTemp": 19.5,
   "source": "Open-Meteo Forecast & Marine API",
   "days": [
-    {
-      "d": "2026-12-30",
-      "am": {
-        "h": 1.6,
-        "p": 6,
-        "w": 8,
-        "dir": "S",
-        "st": "Glassy"
-      },
-      "pm": {
-        "h": 1.6,
-        "p": 6,
-        "w": 12,
-        "dir": "NW",
-        "st": "On-shore"
-      },
-      "nt": {
-        "h": 1.4,
-        "p": 6,
-        "w": 5,
-        "dir": "NW",
-        "st": "Glassy"
-      },
-      "seaTemp": 19.6,
-      "rise": "06:40",
-      "set": "16:45"
-    },
     {
       "d": "2026-12-31",
       "am": {
@@ -43,20 +16,20 @@
         "st": "Glassy"
       },
       "pm": {
-        "h": 0.8,
+        "h": 0.9,
         "p": 6,
         "w": 8,
         "dir": "WNW",
-        "st": "On-shore"
-      },
-      "nt": {
-        "h": 0.7,
-        "p": 6,
-        "w": 4,
-        "dir": "NNW",
         "st": "Glassy"
       },
-      "seaTemp": 19.6,
+      "nt": {
+        "h": 0.8,
+        "p": 6,
+        "w": 3,
+        "dir": "ENE",
+        "st": "Glassy"
+      },
+      "seaTemp": 19.5,
       "rise": "06:41",
       "set": "16:46"
     },
@@ -65,22 +38,22 @@
       "am": {
         "h": 0.6,
         "p": 6,
-        "w": 6,
+        "w": 4,
         "dir": "SE",
         "st": "Glassy"
       },
       "pm": {
         "h": 0.5,
         "p": 6,
-        "w": 7,
-        "dir": "WNW",
+        "w": 6,
+        "dir": "NW",
         "st": "On-shore"
       },
       "nt": {
-        "h": 0.4,
-        "p": 5,
+        "h": 0.5,
+        "p": 6,
         "w": 4,
-        "dir": "E",
+        "dir": "NE",
         "st": "Glassy"
       },
       "seaTemp": 19.5,
@@ -93,20 +66,20 @@
         "h": 0.4,
         "p": 5,
         "w": 4,
-        "dir": "NE",
+        "dir": "ENE",
         "st": "Glassy"
       },
       "pm": {
         "h": 0.3,
         "p": 5,
-        "w": 4,
-        "dir": "NW",
+        "w": 2,
+        "dir": "WSW",
         "st": "Glassy"
       },
       "nt": {
         "h": 0.3,
         "p": 4,
-        "w": 3,
+        "w": 4,
         "dir": "ENE",
         "st": "Glassy"
       },
@@ -126,15 +99,15 @@
       "pm": {
         "h": 0.3,
         "p": 4,
-        "w": 5,
-        "dir": "NW",
+        "w": 4,
+        "dir": "W",
         "st": "Glassy"
       },
       "nt": {
         "h": 0.3,
-        "p": 4,
-        "w": 4,
-        "dir": "SSE",
+        "p": 5,
+        "w": 3,
+        "dir": "SE",
         "st": "Glassy"
       },
       "seaTemp": 19.4,
@@ -145,26 +118,26 @@
       "d": "2027-01-04",
       "am": {
         "h": 0.5,
-        "p": 6,
-        "w": 7,
-        "dir": "SSE",
+        "p": 5,
+        "w": 6,
+        "dir": "SE",
         "st": "Glassy"
       },
       "pm": {
-        "h": 0.4,
-        "p": 6,
-        "w": 7,
-        "dir": "WSW",
+        "h": 0.5,
+        "p": 5,
+        "w": 5,
+        "dir": "W",
         "st": "Glassy"
       },
       "nt": {
         "h": 0.4,
         "p": 6,
         "w": 3,
-        "dir": "ESE",
+        "dir": "E",
         "st": "Glassy"
       },
-      "seaTemp": 19.3,
+      "seaTemp": 19.4,
       "rise": "06:41",
       "set": "16:49"
     },
@@ -173,27 +146,54 @@
       "am": {
         "h": 0.4,
         "p": 5,
-        "w": 9,
-        "dir": "SSE",
+        "w": 7,
+        "dir": "SE",
         "st": "Glassy"
       },
       "pm": {
         "h": 0.4,
         "p": 5,
-        "w": 14,
+        "w": 9,
         "dir": "SW",
-        "st": "Cross"
+        "st": "On-shore"
       },
       "nt": {
         "h": 0.4,
-        "p": 5,
-        "w": 10,
-        "dir": "SW",
-        "st": "Cross"
+        "p": 4,
+        "w": 3,
+        "dir": "E",
+        "st": "Glassy"
       },
-      "seaTemp": 19.3,
+      "seaTemp": 19.4,
       "rise": "06:41",
       "set": "16:49"
+    },
+    {
+      "d": "2027-01-06",
+      "am": {
+        "h": 2,
+        "p": 6,
+        "w": 12,
+        "dir": "SW",
+        "st": "On-shore"
+      },
+      "pm": {
+        "h": 2.2,
+        "p": 7,
+        "w": 19,
+        "dir": "SW",
+        "st": "On-shore"
+      },
+      "nt": {
+        "h": 2.5,
+        "p": 7,
+        "w": 23,
+        "dir": "SW",
+        "st": "On-shore"
+      },
+      "seaTemp": 19.2,
+      "rise": "06:42",
+      "set": "16:50"
     }
   ]
 }
